@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smile Sarowar Dental Clinic</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #007bff; color: white; text-align: center; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .section { margin-bottom: 40px; }
+        .treatment { border: 1px solid #ddd; padding: 15px; margin: 10px 0; background-color: white; }
+        .treatment h3 { margin-top: 0; }
+        form { background-color: white; padding: 20px; border: 1px solid #ddd; }
+        form input, form textarea, form button { display: block; width: 100%; margin-bottom: 10px; padding: 10px; }
+        form button { background-color: #007bff; color: white; border: none; cursor: pointer; }
+        footer { text-align: center; padding: 10px; background-color: #007bff; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Smile Sarowar Dental Clinic</h1>
+        <p>Your smile is our priority. Book an appointment today!</p>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2>About Us</h2>
+            <p>Smile Sarowar Dental Clinic offers top-quality dental care with experienced professionals. We provide a range of treatments to keep your smile healthy and bright.</p>
+            <p>Contact: Phone: +1-123-456-7890 | Email: info@smilesarowar.com | Address: 123 Dental Street, City, State</p>
+        </section>
+
+        <section class="section">
+            <h2>Our Treatments and Prices</h2>
+            <div class="treatment">
+                <h3>Teeth Cleaning</h3>
+                <p>Professional cleaning to remove plaque and tartar.</p>
+                <p><strong>Price: $50</strong></p>
+            </div>
+            <div class="treatment">
+                <h3>Fillings</h3>
+                <p>Restore cavities with durable fillings.</p>
+                <p><strong>Price: $100 - $200 (depending on material)</strong></p>
+            </div>
+            <div class="treatment">
+                <h3>Root Canal</h3>
+                <p>Treat infected tooth roots.</p>
+                <p><strong>Price: $300 - $500</strong></p>
+            </div>
+            <div class="treatment">
+                <h3>Braces</h3>
+                <p>Straighten teeth for a perfect smile.</p>
+                <p><strong>Price: $2,000 - $5,000 (full treatment)</strong></p>
+            </div>
+            <div class="treatment">
+                <h3>Dental Implants</h3>
+                <p>Replace missing teeth with implants.</p>
+                <p><strong>Price: $1,000 - $3,000 per implant</strong></p>
+            </div>
+            <!-- Add more treatments as needed -->
+        </section>
+
+        <section class="section">
+            <h2>Book an Appointment</h2>
+            <form action="https://formspree.io/f/your-form-id" method="POST">  <!-- Replace with your Formspree ID or another service -->
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="treatment">Treatment Type:</label>
+                <select id="treatment" name="treatment" required>
+                    <option value="">Select Treatment</option>
+                    <option value="Teeth Cleaning">Teeth Cleaning</option>
+                    <option value="Fillings">Fillings</option>
+                    <option value="Root Canal">Root Canal</option>
+                    <option value="Braces">Braces</option>
+                    <option value="Dental Implants">Dental Implants</option>
+                </select>
+
+                <label for="message">Additional Notes:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <button type="submit">Submit Appointment Request</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Smile Sarowar Dental Clinic. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Optional: Add JavaScript for form validation or interactivity
+        document.querySelector('form').addEventListener('submit', function(e) {
+            alert('Thank you! Your appointment request has been submitted.');
+        });
+    </script>
+</body>
+</html>
